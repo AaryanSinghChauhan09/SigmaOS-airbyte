@@ -1,6 +1,6 @@
 ---
 name: sigmaos-airbyte-maintenance
-description: Maintain SigmaOS-airbyte (system): Airbyte ELT connector management for SigmaOS
+description: "Maintain SigmaOS-airbyte (system): Airbyte ELT connector management for SigmaOS"
 ---
 
 # SigmaOS-airbyte Maintenance & Parity Skill
